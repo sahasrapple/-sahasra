@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Code Learning Assistant</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color:rosybrown;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      font-style: oblique;
+      background-color: blueviolet;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+       background-color:blueviolet
+      to   { text-shadow: 0 0 20px #ff8a00, 0 0 40px #e52e71; }
+    }
+
+    p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 25px;
+      line-height: 1.6;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 25px;
+      margin: 15px;
+      backdrop-filter: blur(10px);
+      transition: transform 0.4s ease, background 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #ffda79;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      background: linear-gradient(45deg, #ff512f, #dd2476);
+      color: white;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #ff512f, 0 0 40px #dd2476;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🚀 Code Learning Assistant</h1>
+  <p>
+    An innovative platform to help students and developers learn programming 
+    through <strong>code analysis</strong>, <strong>error detection</strong>, 
+    <strong>debugging suggestions</strong>, and <strong>interactive tutorials</strong>.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🔎 Code Analysis</h3>
+      <p>Get instant insights into your code quality and performance.</p>
+    </div>
+    <div class="card">
+      <h3>⚠ Error Detection</h3>
+      <p>Find and fix syntax or logic errors quickly and easily.</p>
+    </div>
+    <div class="card">
+      <h3>🛠 Debugging Help</h3>
+      <p>Receive smart debugging tips to resolve coding issues faster.</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Exercises</h3>
+      <p>Practice with auto-generated problems to sharpen your skills.</p>
+    </div>
+    <div class="card">
+      <h3>📚 Tutorials</h3>
+      <p>Follow interactive tutorials to master programming step by step.</p>
+    </div>
+  </div>
+
+  <button class="btn" onclick="showMessage()">Start Learning</button>
+
+  <footer>
+    © 2025 Code Learning Assistant | Learn. Debug. Succeed.
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("🎉 Welcome to the Code Learning Assistant! Let's start coding!");
+    }
+  </script>
+</body>
+</html>
